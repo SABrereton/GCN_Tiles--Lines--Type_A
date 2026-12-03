@@ -26,7 +26,7 @@ and the Great Collective Nobody.
 
 GCN Tiles: Lines - Type A is a fork from the "Tetris (in C and NCURSES)"
 -"master" branch obtained from the "Tetris (in C and NCURSES)" project
-repository hosted at GitHub as it was in October 2026 - https://github.com/brenns10/tetris at the time of writing
+repository hosted at GitHub as it was in October 2026 - https://github.com/brenns10/tetris at the time of writing.
 
 
 ### Implementations
