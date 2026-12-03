@@ -45,5 +45,5 @@ The implementations that have currently been released can be found via the follo
 
 * "Tetris (in C and NCURSES)"
 
-"Tetris (in C and NCURSES)" was licenced under the terms of the
+"Tetris (in C and NCURSES)" was licensed under the terms of the
 BSD-3-Clause Licence when forked in October 2026.
