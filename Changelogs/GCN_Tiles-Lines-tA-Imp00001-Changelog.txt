@@ -1,0 +1,92 @@
+
+                      GCN Tiles: Lines - Type A
+                      -------------------------
+                       Implementation: Imp00001
+                       ------------------------
+                  
+                              Changelog
+                              ---------
+
+
+=== Version 0.1 - [01-12-2026] ===
+
+Initial version.
+
+Consists of a fork from the source components of
+"Tetris (in C and NCURSES)" by Stephen Brennan.
+
+This was obtained from Stephen Brennan's project repository for
+Tetris (in C and NCURSES) hosted on GitHub (https://github.com/ at
+the time of writing).
+
+Notes, observations and/or changes follow:
+
+    * In main.c ... changed  #include <ncurses.h> ...to... #include <curses.h>
+
+    * Moved the initialisation and Deinitialisation of CURSES to
+      the beginning and end of the program.
+
+    * Program no longer ends after one solitary round of gameplay.
+    
+    * Added a "Front Matter" component to the program from which users
+      can begin a round of gameplay, find information such as
+      how to play and credits.
+      
+    * Changed some of the colours of the tetromino shapes:
+    
+        I - from Cyan    to Magenta
+        J - unchanged
+        L - from White   to Red
+        O - from Yellow  to White
+        S - unchanged
+        T - from Magenta to Cyan
+        Z - from Red     to Yellow
+
+    * Added "Soft drop".
+    
+    * Changed some gameplay controls:
+
+        > Move left        ==== was [Left cursor/arrow]  :: now [a]
+        > Move right       ==== was [Right cursor/arrow] :: now [d]
+        > Rotate clockwise ==== was [Up cursor/arrow]    :: now [w]
+        > Hard drop        ==== was [Down cursor/arrow]  :: now [f]
+        > Soft drop        ==== was  N/A                 :: now [s]
+
+        > End game         ==== was [q]                  :: now [5]
+        > Save and quit    ==== was [s]                  :: now [0]
+
+        > Hold shape       ==== still [space bar/key]
+        > Pause game       ==== still [p]
+
+    * Moved display of final score to a screen between the end of a
+      round of gameplay and the redisplaying of the Front Matter.
+
+    * Changed the name of the filename used when saving a game to
+     " GCNT_Lines.save "
+
+    * Included a section at the beginning of each source code file
+      which contains information about what program they are a
+      component of.
+
+    * Commented out SDL code - Probably remove in future, not planning
+      to use SDL in this implementation.
+
+    * Disabled "Boss key" functionality - Probably remove in future,
+      not planning to use.
+
+
+----------------------------------------------------------------------
+changelog ABOVE: GCN Tiles: Lines - Type A - Implementation: Imp00001
+
+
+++++ Forked from "Tetris (in C and NCURSES)"
+++++ "master" branch
+++++ obtained from "Tetris (in C and NCURSES)" project repository hosted at GitHub
+++++ as it was in October 2026
+
+
+changelog BELOW: "Tetris (in C and NCURSES)"
+----------------------------------------------------------------------
+
+
+N/A
