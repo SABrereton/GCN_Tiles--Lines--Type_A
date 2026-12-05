@@ -15,7 +15,7 @@ consist of one or more gameplay modes based on the gameplay of the videogame
 Tetris created by Alexey Pajitnov.
 
 The "Type A" designation in this case means that this program is forked from
-the game program "Tetris (in C and NCURSES)"s.
+the game program "Tetris (in C and NCURSES)".
 
 "Tetris (in C and NCURSES)" is a Tetris clone which was developed by
 Stephen Brennan. It is written in the C programming language and uses
